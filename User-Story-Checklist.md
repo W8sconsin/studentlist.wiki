@@ -5,4 +5,6 @@
 - [ ] The teacher can rapidly delete the whole list of students using a menu option.
 - [ ] The teacher can randomize the student list.
 - [ ] The teacher sees the list as alphabetized by default.
+### Class Manager User Stories
 - [ ] The teacher can create multiple classes of students.
+More to come...
