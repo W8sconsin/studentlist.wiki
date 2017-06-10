@@ -5,3 +5,9 @@ The app is a single screen web application that allows a user (referred to herea
 
 ## New contributor: June 8, 2017
 <a href="https://github.com/bheinle7">Ben</a> joins the project as a contributor.
+
+## New contributor: June 9, 2017
+A new branch for Angular controller for course management has been created.  The controller currently has a similar layout to studentlist.html.  The layout for this course manager should be revisited, though, as this project ramps up.
+
+## New contributor: June 10, 2017
+<a href="https://github.com/jakemager">Jake</a> joins the project as a contributor.
