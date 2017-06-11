@@ -11,3 +11,11 @@ A new branch for Angular controller for course management has been created.  The
 
 ## New contributor: June 10, 2017
 <a href="https://github.com/jakemager">Jake</a> joins the project as a contributor.
+
+## First bi-weekly meeting for all contributors
+Tuesday, June 20 at 7pm CST on Google Hangout
+Agenda: 
+1) Ice breakers & introductions - Get to meet your awesome peers and people you'll be working with on this project!
+2) Discuss upcoming user stories, plan for this month's development
+3) Divvy up tasks, figure out who's work on what
+4) Discuss preferred modes of contact/communication
