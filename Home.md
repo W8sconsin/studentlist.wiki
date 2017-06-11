@@ -1,7 +1,7 @@
 # Student List News
 
 ## First bi-weekly meeting for all contributors
-Tuesday, June 20 at 7pm CST on Google Hangout
+Tuesday, June 20 at 7pm CST on Google Hangout<br>
 Agenda: 
 1) Ice breakers & introductions - Get to meet your awesome peers and people you'll be working with on this project!
 2) Discuss upcoming user stories, plan for this month's development
