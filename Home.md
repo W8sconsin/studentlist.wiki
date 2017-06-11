@@ -1,17 +1,5 @@
 # Student List News
 
-## Project state update: June 5, 2017
-The app is a single screen web application that allows a user (referred to hereafter as "the teacher") to rapidly create a list of students for in-class use.  The teacher adds a student using an input field and an add button.  Pressing "x" by a student name rapidly deletes a student's name.
-
-## New contributor: June 8, 2017
-<a href="https://github.com/bheinle7">Ben</a> joins the project as a contributor.
-
-## Feature update: June 9, 2017
-A new branch for Angular controller for course management has been created.  The controller currently has a similar layout to studentlist.html.  The layout for this course manager should be revisited, though, as this project ramps up.
-
-## New contributor: June 10, 2017
-<a href="https://github.com/jakemager">Jake</a> joins the project as a contributor.
-
 ## First bi-weekly meeting for all contributors
 Tuesday, June 20 at 7pm CST on Google Hangout
 Agenda: 
@@ -19,3 +7,15 @@ Agenda:
 2) Discuss upcoming user stories, plan for this month's development
 3) Divvy up tasks, figure out who's work on what
 4) Discuss preferred modes of contact/communication
+
+## New contributor: June 10, 2017
+<a href="https://github.com/jakemager">Jake</a> joins the project as a contributor.
+
+## Feature update: June 9, 2017
+A new branch for Angular controller for course management has been created.  The controller currently has a similar layout to studentlist.html.  The layout for this course manager should be revisited, though, as this project ramps up.
+
+## New contributor: June 8, 2017
+<a href="https://github.com/bheinle7">Ben</a> joins the project as a contributor.
+
+## Project state update: June 5, 2017
+The app is a single screen web application that allows a user (referred to hereafter as "the teacher") to rapidly create a list of students for in-class use.  The teacher adds a student using an input field and an add button.  Pressing "x" by a student name rapidly deletes a student's name.
