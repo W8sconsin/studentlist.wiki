@@ -9,7 +9,7 @@ Agenda:
 4) Discuss preferred modes of contact/communication
 
 ## New tool: June 12, 2017
-Try out Trello for collaboration! https://trello.com/b/ppeaNuhT/student-list
+Try out Trello for collaboration! Create an account. https://trello.com/b/ppeaNuhT/student-list
 
 ## New contributor: June 10, 2017
 <a href="https://github.com/jakemager">Jake</a> joins the project as a contributor.
