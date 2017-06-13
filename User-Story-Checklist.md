@@ -1,3 +1,5 @@
+### List User Stories
+- [ ] The teacher can drag names around to reorder them.
 ### Menu-Related User Stories
 - [ ] The teacher can click on a floating icon to open a grouping and sorting menu.
 - [ ] The teacher can put students randomly into equal-sized, color-coded groups by clicking on a menu option.
