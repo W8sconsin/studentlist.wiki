@@ -5,7 +5,7 @@ Welcome, and thank you for contributing to this project!  This is on-boarding in
   * Don't rush. This project is low stress, and deadlines that we set are just to keep the project moving forward.  Some projects and development situations are high pressure; this is not one of them.
   * If you make a mistake, tell others. And it's okay! It really isn't a big deal. We have project testers that help us identify bugs, and we want to kill any bugs before they get cascaded to other branches.  It's good to keep local backups.
   * Try to be sure that you are working "with the latest".  It sucks to realize that you've been developing on old, outdated code.
-  * Both testers and developers should document their work.  This helps everyone.
+  * Testers, researchers, designers, and developers should all document their work.  This helps everyone.
 
 ## Non-discrimination, outreach, and anti-bullying policy
   * Bullying is not allowed in this project. Be nice and treat everyone with respect.
