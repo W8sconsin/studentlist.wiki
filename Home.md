@@ -8,6 +8,12 @@ Agenda:
 3) Divvy up tasks, figure out who's work on what
 4) Discuss preferred modes of contact/communication
 
+## Feature update: June 14, 2017
+Checkout the menu in development in the navbar branch.
+
+## New contributor: June 13, 2017
+<a href="https://github.com/lestec">Leslie</a> joins the project as a contributor.
+
 ## New tool: June 12, 2017
 Try out Trello for collaboration! Create an account. https://trello.com/b/ppeaNuhT/student-list
 
