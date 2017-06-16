@@ -1,7 +1,7 @@
 Please follow this basic template:
 * Date - Branch checked.
 <p>Bugs found:</p>
-<p>Issue(s) created? create</p>
+<p>Issue(s) created?</p>
 <p>Notes:</p>
 
 -----------------------
