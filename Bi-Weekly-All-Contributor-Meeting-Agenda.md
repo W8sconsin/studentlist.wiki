@@ -1,5 +1,5 @@
 - [ ] Introductions - Get to meet your awesome peers and people you'll be working with on this project!
-- [ ] a. Where are you from? Favorite movie? Favorite programming language/dev tool? Dream vacation?
+- [ ] a. Name? Where are you from? Favorite movie? Favorite programming language/dev tool? Dream vacation?
 - [ ] b. Ice Breaker - Two truths and a lie.
 ------------------------------------------------------
 - [ ] Go over branches, contributing guidelines.
