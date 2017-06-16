@@ -3,7 +3,7 @@
 ## First bi-weekly meeting for all contributors
 Tuesday, June 20 at 7pm CST on Google Hangout<br><br>
 Agenda: 
-1) Introductions - Get to meet your awesome peers and people you'll be working with on this project!
+1) Introductions - Get to meet your awesome peers and people you'll be working with on this project!<br>
   a. Where are you from? Favorite movie? Favorite programming language/dev tool? Dream vacation?<br>
   b. Ice Breaker - Two truths and a lie.<br>
 2) Discuss upcoming user stories, plan for this month's development
