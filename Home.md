@@ -8,8 +8,11 @@ Agenda:
 3) Divvy up tasks, figure out who's work on what
 4) Discuss preferred modes of contact/communication
 
+## New contributors: June 15, 2017
+Lanai, Richard, and Michael join the project as contributors.
+
 ## Feature update: June 14, 2017
-Checkout the menu in development in the navbar branch.
+Check out the menu in development in the navbar branch.
 
 ## New contributor: June 13, 2017
 <a href="https://github.com/lestec">Leslie</a> joins the project as a contributor.
