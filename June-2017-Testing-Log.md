@@ -6,13 +6,13 @@ Notes:
 
 -----------------------
 * June 16, 2017 - Master checked.
-Bugs found: Bootstrap 4 is alpha., Angular v. jQuery
-Issue created? Hold off until Tuesday's all-contributor meeting.
-Notes:
-Hello William,
+<p>Bugs found: Bootstrap 4 is alpha., Angular v. jQuery</p>
+<p>Issue created? Hold off until Tuesday's all-contributor meeting.</p>
+<p>Notes:</p>
+<p>Hello William,</p>
      <p>I was looking over the code last night.  I noticed you wanted to use Bootstrap 4.  Bootstrap 4 is currently in the alpha phase which makes using it as 'use it at your own risk'.  Selectors and other features may change from the beta to production releases.  If it does change, Bootstrap 4 code would have to be changed.  Internet Explorer 9 and below aren't supported by Bootstrap 4 yet.(IE somehow still lives)  I noticed there was an issue with Bootstrap 4 and you used plain CSS for the menu button.  I also noticed you were using JQuery and the menu didn't work, is there a reason why JQuery was used instead of making the menu bar function through Angular?  I found an article on this: https://medium.com/@ladyleet/popups-modals-and-navigation-using-angular-material-2-components-in-your-angular-2-project-faf510dbcdee.  </p>
-<p>Thank you,
-Richard</p>
+<p>Thank you,</p>
+<p>Richard</p>
 
 <p>Hi Richard,
 Do you have a Github account?  I will add you as a contributor.  Once you're added as a contributor; post information like this here: https://github.com/W8sconsin/studentlist/wiki/June-2017-Testing-Log  I'm going to copy our emails here, so that the whole group can follow what's going on.</p>
