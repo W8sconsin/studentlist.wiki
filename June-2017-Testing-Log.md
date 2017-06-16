@@ -1,8 +1,8 @@
 Please follow this basic template:
 * Date - Branch checked.
-Bugs found:
-Issue(s) created? create
-Notes:
+<p>Bugs found:</p>
+<p>Issue(s) created? create</p>
+<p>Notes:</p>
 
 -----------------------
 * June 16, 2017 - Master checked.
