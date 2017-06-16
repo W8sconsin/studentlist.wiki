@@ -1,4 +1,4 @@
-<p>[]  Introductions - Get to meet your awesome peers and people you'll be working with on this project!</p>
+- [] Introductions - Get to meet your awesome peers and people you'll be working with on this project!
 <p>a. Where are you from? Favorite movie? Favorite programming language/dev tool? Dream vacation?</p>
 <p>b. Ice Breaker - Two truths and a lie.</p>
 ----------------------
