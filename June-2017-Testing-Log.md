@@ -22,8 +22,8 @@ Do you have a Github account?  I will add you as a contributor.  Once you're add
 
 <p>We are going to have jQuery and Angular in coexistence on this project.  jQuery is easy to develop and more people know it with while Angular is pretty hard and it's new for most everyone.  I think it's likely that we will follow this pattern on some components: jQuery first, then more and more Angular in later versions.</p>
 
-<p>Thanks for your work!
-- Bill</p>
+<p>Thanks for your work!</p>
+<p>- Bill</p>
 
 ----------------------
 
