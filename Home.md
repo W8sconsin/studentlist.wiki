@@ -1,7 +1,7 @@
 # Student List News
 
 ## New guidelines for developers and branches
-We'll talk more at the <a href="https://github.com/W8sconsin/studentlist/blob/master/contributing.md">all-contributor meeting</a> on Tuesday.  Please look through these, and bring questions or ideas to the meeting.
+Read the new <a href="https://github.com/W8sconsin/studentlist/blob/master/contributing.md">contributing.md</a>.  We'll talk more at the all-contributor meeting on Tuesday.  Please look through these, and bring questions or ideas to the meeting.
 
 ## First bi-weekly meeting for all contributors
 Tuesday, June 20 at 7pm CST on Google Hangout<br><br>
