@@ -2,9 +2,9 @@
 - [ ] a. Name? Where are you from? Favorite movie? Favorite programming language/dev tool? Dream vacation?
 - [ ] b. Ice Breaker - Two truths and a lie.
 ------------------------------------------------------
-- [ ] Go over branches, contributing guidelines.
+- [ ] Go over branches, contributing guidelines, Github.
 ------------------------------------------------------
-- [ ] Discuss upcoming user stories, plan for this month's development
+- [ ] Release new mockups and user stories, discuss upcoming user stories, plan for this month's development
 ------------------------------------------------------
 - [ ] Divvy up tasks, figure out who's work on what, schedule meetings, set up teams
 ------------------------------------------------------
