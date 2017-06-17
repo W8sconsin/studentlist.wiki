@@ -23,3 +23,6 @@
 - [ ] Debugging
 - [ ] Put together a Github Resource list
 - [ ] Contributor liaison - maintain list of scheduled meetings
+- [ ] Develop utility function that trims, strips special characters
+- [ ] Develop utility function that limits characters to alphanumeric, spaces, dashes
+- [ ] Research supporting non-English characters
