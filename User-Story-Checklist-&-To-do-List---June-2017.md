@@ -14,11 +14,11 @@
 - [ ] Research Bootstrap and update references and code where necessary
 - [ ] Research Modernizr and add reference https://modernizr.com/
 - [ ] Write the Mongo database to support class manager
-- [ ] Get a very simple MEAN solution architecture set up. @W8sconsin
+- [ ] Get a very simple MEAN solution architecture set up. 
 - [ ] Develop the Angular for class list management
 - [ ] Research the Github Pages website for marketing this application
-- [ ] Establish a system of version & version releases @W8sconsin
-- [ ] Develop a regression test @W8sconsin
+- [ ] Establish a system of version & version releases 
+- [ ] Develop a regression test 
 - [ ] Research other software & apps that are "teacher aids" and develop a presentation with screenshots and feature lists
 - [ ] Debugging
 - [ ] Put together a Github Resource list
@@ -26,3 +26,6 @@
 - [ ] Develop utility function that trims, strips special characters
 - [ ] Develop utility function that limits characters to alphanumeric, spaces, dashes
 - [ ] Research supporting non-English characters
+- [ ] Create a /js folder with separate app.js, studentListCtrl.js, classManagerCtrl.js, functions.js, and any new js we're creating, update references
+- [ ] Be sure all jQuery functions are housed in functions.js and that jQuery works, update references
+- [ ] Create a /css folder with styles.css in it, update references
