@@ -1,3 +1,4 @@
+**Items in bold are high priority**
 
 ### Menu-Related User Stories
 - [ ] **The teacher can click on a corner icon to open a menu of options to do things like sorting, grouping, etc.**
