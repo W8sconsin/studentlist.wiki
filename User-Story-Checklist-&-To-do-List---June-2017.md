@@ -7,8 +7,8 @@
 - [ ] The teacher can randomize the student list.
 - [ ] The teacher sees the list as alphabetized by default.
 ### Class Manager User Stories
-- [ ] The teacher can see all their lists in one place.
-- [ ] The teacher can see how many students are in each list.
+- [ ] **The teacher can see all their lists in one place.**
+- [ ] **The teacher can see how many students are in each list.**
 - [ ] The teacher can drag their lists to organize them.
 - [ ] The teacher can use two clicks to open a list: one click on the list, another click to open the list.
 ### To-do list
@@ -18,12 +18,12 @@
 - [ ] Get a very simple MEAN solution architecture set up. 
 - [ ] Develop the Angular for class list management
 - [ ] Research the Github Pages website for marketing this application
-- [ ] Establish a system of version & version releases 
-- [ ] Develop a regression test 
+- [ ] **Establish a system of version & version releases** 
+- [ ] **Develop a regression test** 
 - [ ] Research other software & apps that are "teacher aids" and develop a presentation with screenshots and feature lists
 - [ ] Debugging
 - [ ] Put together a Github Resource list
-- [ ] Contributor liaison - maintain list of scheduled meetings
+- [ ] **Contributor liaison - maintain list of scheduled meetings**
 - [ ] Develop utility function that trims, strips special characters
 - [ ] Develop utility function that limits characters to alphanumeric, spaces, dashes
 - [ ] Research supporting non-English characters
