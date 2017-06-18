@@ -29,3 +29,7 @@
 - [ ] Create a /js folder with separate app.js, studentListCtrl.js, classManagerCtrl.js, functions.js, and any new js we're creating, update references
 - [ ] Be sure all jQuery functions are housed in functions.js and that jQuery works, update references
 - [ ] Create a /css folder with styles.css in it, update references
+- [ ] Build MongoDB for Class Manager
+- [ ] Connect Class Manager to MongoDB
+- [ ] Create Save List option in menu that adds list to database
+- [ ] Get solution components built and working together
