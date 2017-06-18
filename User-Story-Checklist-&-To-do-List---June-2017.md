@@ -1,6 +1,6 @@
 
 ### Menu-Related User Stories
-**- [ ] The teacher can click on a corner icon to open a menu of options to do things like sorting, grouping, etc.**
+- [ ] **The teacher can click on a corner icon to open a menu of options to do things like sorting, grouping, etc.**
 - [ ] The teacher can put students randomly into equal-sized, color-coded groups by clicking on a menu option.
 - [ ] The teacher can track student participation by clicking on a menu option with a tally mark feature.
 - [ ] The teacher can rapidly delete the whole list of students using a menu option.
