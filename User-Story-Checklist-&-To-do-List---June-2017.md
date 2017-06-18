@@ -12,7 +12,7 @@
 - [ ] The teacher can drag their lists to organize them.
 - [ ] The teacher can use two clicks to open a list: one click on the list, another click to open the list.
 ### To-do list
-- [ ] Research Bootstrap and update references and code where necessary
+- [ ] **Research Bootstrap and update references and code where necessary**
 - [ ] Research Modernizr and add reference https://modernizr.com/
 - [ ] Write the Mongo database to support class manager
 - [ ] Get a very simple MEAN solution architecture set up. 
