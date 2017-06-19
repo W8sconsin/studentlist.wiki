@@ -16,7 +16,7 @@
 - [x] Research Bootstrap and update references and code where necessary
 - [ ] **Research Modernizr and add reference https://modernizr.com/**
 - [ ] Write the Mongo database to support class manager
-- [ ] Get a very simple MEAN solution architecture set up. 
+- [ ] **Get a very simple MEAN solution architecture set up.**
 - [ ] Develop the Angular for class list management
 - [ ] Research the Github Pages website for marketing this application
 - [ ] **Establish a system of version & version releases** 
