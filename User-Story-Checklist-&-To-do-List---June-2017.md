@@ -1,20 +1,20 @@
 **Items in bold are high priority**
 
 ### Menu-Related User Stories
-- [ ] **The teacher can click on a corner icon to open a menu of options to do things like sorting, grouping, etc.**
+- [x] The teacher can click on a corner icon to open a menu of options to do things like sorting, grouping, etc.
 - [ ] The teacher can put students randomly into equal-sized, color-coded groups by clicking on a menu option.
 - [ ] The teacher can track student participation by clicking on a menu option with a tally mark feature.
 - [ ] The teacher can rapidly delete the whole list of students using a menu option.
-- [ ] The teacher can randomize the student list.
-- [ ] The teacher sees the list as alphabetized by default.
+- [ ] **The teacher can randomize the student list.**
+- [ ] **The teacher sees the list as alphabetized.**
 ### Class Manager User Stories
 - [ ] **The teacher can see all their lists in one place.**
 - [ ] **The teacher can see how many students are in each list.**
 - [ ] The teacher can drag their lists to organize them.
 - [ ] The teacher can use two clicks to open a list: one click on the list, another click to open the list.
 ### To-do list
-- [ ] **Research Bootstrap and update references and code where necessary**
-- [ ] Research Modernizr and add reference https://modernizr.com/
+- [x] Research Bootstrap and update references and code where necessary
+- [ ] **Research Modernizr and add reference https://modernizr.com/**
 - [ ] Write the Mongo database to support class manager
 - [ ] Get a very simple MEAN solution architecture set up. 
 - [ ] Develop the Angular for class list management
@@ -28,8 +28,8 @@
 - [ ] Develop utility function that trims, strips special characters
 - [ ] Develop utility function that limits characters to alphanumeric, spaces, dashes
 - [ ] Research supporting non-English characters
-- [ ] Create a /js folder with separate app.js, studentListCtrl.js, classManagerCtrl.js, functions.js, and any new js we're creating, update references
-- [ ] Be sure all jQuery functions are housed in functions.js and that jQuery works, update references
+- [x] Create a /js folder with separate app.js, studentListCtrl.js, classManagerCtrl.js, functions.js, and any new js we're creating, update references
+- [x] Be sure all jQuery functions are housed in functions.js and that jQuery works, update references
 - [ ] Create a /css folder with styles.css in it, update references
 - [ ] Build MongoDB for Class Manager
 - [ ] Connect Class Manager to MongoDB
