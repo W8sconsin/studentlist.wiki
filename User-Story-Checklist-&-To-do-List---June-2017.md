@@ -39,3 +39,4 @@
 - [ ] **Style narrower tiles and put in columns on big screens - This might be a good spot for Bootstrap or otherwise media queries**
 - [ ] Hovering x on a tile should show a pointing finger.
 - [ ] On wide screens, the menu should be narrower.
+- [ ] Widen input field to 300px
