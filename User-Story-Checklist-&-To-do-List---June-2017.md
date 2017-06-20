@@ -35,3 +35,4 @@
 - [ ] Connect Class Manager to MongoDB
 - [ ] Create Save List option in menu that adds list to database
 - [ ] Get solution components built and working together
+- [ ] Add breakpoints for media queries.  This might be overkill, but worth considering: https://responsivedesign.is/develop/browser-feature-support/media-queries-for-common-device-breakpoints/
