@@ -37,3 +37,5 @@
 - [ ] Get solution components built and working together
 - [x] Add breakpoints for media queries.  https://gist.github.com/W8sconsin/b718934ae6b28442f51ca30583db73b6
 - [ ] **Style narrower tiles and put in columns on big screens - This might be a good spot for Bootstrap or otherwise media queries**
+- [ ] Hovering x on a tile should show a pointing finger.
+- [ ] On wide screens, the menu should be narrower.
