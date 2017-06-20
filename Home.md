@@ -4,9 +4,6 @@
 Tuesday, June 20 at 7pm CST on Google Hangout<br><br>
 <a href="https://github.com/W8sconsin/studentlist/wiki/Bi-Weekly-All-Contributor-Meeting-Agenda">Agenda</a>
 
-## June 2017 User stories & To-do list
-Start thinking about what you want to work on. <a href="https://github.com/W8sconsin/studentlist/wiki/User-Story-Checklist-&-To-do-List---June-2017">User stories & To-do list</a>
-
 ## New guidelines for developers and branches: June 16, 2017
 Read the new <a href="https://github.com/W8sconsin/studentlist/blob/master/contributing.md">contributing.md</a>.  We'll talk more at the all-contributor meeting on Tuesday.  Please look through these, and bring questions or ideas to the meeting.
 
