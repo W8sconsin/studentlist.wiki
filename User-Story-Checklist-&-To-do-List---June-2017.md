@@ -35,4 +35,5 @@
 - [ ] Connect Class Manager to MongoDB
 - [ ] Create Save List option in menu that adds list to database
 - [ ] Get solution components built and working together
-- [ ] Add breakpoints for media queries.  https://gist.github.com/W8sconsin/b718934ae6b28442f51ca30583db73b6
+- [x] Add breakpoints for media queries.  https://gist.github.com/W8sconsin/b718934ae6b28442f51ca30583db73b6
+- [ ] ** Style narrower tiles and put in columns on big screens **
