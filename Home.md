@@ -1,5 +1,12 @@
 # Student List News
 
+## All contributors meeting minutes: June 21, 2017
+* Team members met one another
+* Discussed logging in and authorization possibilities.  This will need further research.
+* Ben and Bill are looking at solution architecture, MEAN stack, and DB.
+* Leslie will be working on CSS and JS for class_manager.html
+* Mahmud and Ben set up Trello.  Great work guys!  Everyone please use Trello to keep track of our development and to find out what is available to work on.
+
 ## First bi-weekly meeting for all contributors: June 20, 2017
 Tuesday, June 20 at 7pm CST on Google Hangout<br><br>
 <a href="https://github.com/W8sconsin/studentlist/wiki/Bi-Weekly-All-Contributor-Meeting-Agenda">Agenda</a>
