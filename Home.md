@@ -11,6 +11,9 @@
 Tuesday, June 20 at 7pm CST on Google Hangout<br><br>
 <a href="https://github.com/W8sconsin/studentlist/wiki/Bi-Weekly-All-Contributor-Meeting-Agenda">Agenda</a>
 
+## New contributors: June 19, 2017
+Mahmud join the project as a contributor.
+
 ## New guidelines for developers and branches: June 16, 2017
 Read the new <a href="https://github.com/W8sconsin/studentlist/blob/master/contributing.md">contributing.md</a>.  We'll talk more at the all-contributor meeting on Tuesday.  Please look through these, and bring questions or ideas to the meeting.
 
