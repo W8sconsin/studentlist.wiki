@@ -1,5 +1,8 @@
 # Student List News
 
+## New tool: June 22, 2017
+Leslie is going to set up Slack for us.  Look for an invite in the near future.
+
 ## All contributors meeting minutes: June 21, 2017
 * Team members met one another
 * Discussed logging in and authorization possibilities.  This will need further research.
