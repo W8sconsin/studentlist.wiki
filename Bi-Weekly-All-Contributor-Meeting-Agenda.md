@@ -1,3 +1,11 @@
+Meeting #2:
+- [ ] Warm-up - a. What is one technology-related thing that you learned over the past couple of weeks?
+b. Two truths and a lie.
+------------------------------------------------------
+- [ ] Go through our task in Trello. What's done, in progress, and not started?  Each person will have a chance to talk about what he or she is working on and ask questions.
+------------------------------------------------------
+------------------------------------------------------
+Meeting #1:
 - [ ] Introductions - Get to meet your awesome peers and people you'll be working with on this project!
 - [ ] a. Name? Where are you from? Favorite movie? Favorite programming language/dev tool? Dream vacation?
 - [ ] b. Ice Breaker - Two truths and a lie.
