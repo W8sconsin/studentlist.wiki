@@ -1,4 +1,8 @@
 # Student List News
+## Meeting for all contributors: July 5, 2017
+**NOTE: This meeting will be on Wednesday to avoid the US Fourth of July Holiday.**
+Wednesday, June 20 at 7pm CST on Google Hangout<br><br>
+<a href="https://github.com/W8sconsin/studentlist/wiki/Bi-Weekly-All-Contributor-Meeting-Agenda">Agenda</a>
 
 ## New tool: June 22, 2017
 Leslie is going to set up Slack for us.  Look for an invite in the near future.
