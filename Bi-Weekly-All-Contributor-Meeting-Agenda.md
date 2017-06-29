@@ -1,5 +1,5 @@
 Meeting #2:
-- [ ] Warm-up - a. What is one technology-related thing that you learned over the past couple of weeks?<br>
+- [ ] Warm-up - <br>a. What is one technology-related thing that you learned over the past couple of weeks?<br>
 b. Two truths and a lie.
 ------------------------------------------------------
 - [ ] Go through our task in Trello. What's done, in progress, and not started?  Each person will have a chance to talk about what he or she is working on and ask questions.
