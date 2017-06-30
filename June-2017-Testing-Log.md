@@ -1,17 +1,17 @@
 Please follow this basic template:
-* Date - Branch checked.
+<p>Date - Branch checked.</p>
 <p>Bugs found:</p>
 <p>Issue(s) created?</p>
 <p>Notes:</p>
 -----------------------
 <br>
-* June 30, 2017 - Regression Test 1 posted in Trello.
+<p>June 30, 2017 - Regression Test 1 posted in Trello.</p>
 <p>Bugs found:N/A</p>
 <p>Issue(s) created?N/A</p>
 <p>Notes:Look through the test on Trello, leave comments.</p>
 -----------------------
 <br>
-* June 16, 2017 - Master checked.
+<p>June 16, 2017 - Master checked.</p>
 <p>Bugs found: Bootstrap 4 is alpha., Angular v. jQuery</p>
 <p>Issue created? Hold off until Tuesday's all-contributor meeting.</p>
 <p>Notes:</p>
@@ -33,7 +33,7 @@ Do you have a Github account?  I will add you as a contributor.  Once you're add
 
 ----------------------
 <br>
-* June 10, 2017 - Master checked. 
+<pJune 10, 2017 - Master checked. </p>
 Bugs found: Bootstrap 4.0 reference creates a console error.
 Issue(s) created? Yes.
 Notes: Bootstrap 4.0 created an error as pointed out by Jake when he cloaned the Master.  Researching the error indicates that there might need to be a Tether reference with Bootrap 4.0.  For now, Bill removed the Bootstrap references from the Master.  This fixed the bug as checked by Jake.
