@@ -4,11 +4,13 @@ Please follow this basic template:
 <p>Issue(s) created?</p>
 <p>Notes:</p>
 -----------------------
+<br>
 * June 30, 2017 - Regression Test 1 posted in Trello.
 <p>Bugs found:N/A</p>
 <p>Issue(s) created?N/A</p>
 <p>Notes:Look through the test on Trello, leave comments.</p>
 -----------------------
+<br>
 * June 16, 2017 - Master checked.
 <p>Bugs found: Bootstrap 4 is alpha., Angular v. jQuery</p>
 <p>Issue created? Hold off until Tuesday's all-contributor meeting.</p>
@@ -30,7 +32,7 @@ Do you have a Github account?  I will add you as a contributor.  Once you're add
 <p>- Bill</p>
 
 ----------------------
-
+<br>
 * June 10, 2017 - Master checked. 
 Bugs found: Bootstrap 4.0 reference creates a console error.
 Issue(s) created? Yes.
