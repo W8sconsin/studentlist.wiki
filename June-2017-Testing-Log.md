@@ -3,7 +3,11 @@ Please follow this basic template:
 <p>Bugs found:</p>
 <p>Issue(s) created?</p>
 <p>Notes:</p>
-
+-----------------------
+* June 30, 2017 - Regression Test 1 posted in Trello.
+<p>Bugs found:N/A</p>
+<p>Issue(s) created?N/A</p>
+<p>Notes:Look through the test on Trello, leave comments.</p>
 -----------------------
 * June 16, 2017 - Master checked.
 <p>Bugs found: Bootstrap 4 is alpha., Angular v. jQuery</p>
