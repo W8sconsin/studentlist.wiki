@@ -4,6 +4,8 @@ b. Two truths and a lie.
 ------------------------------------------------------
 - [ ] Go through our task in Trello. What's done, in progress, and not started?  Each person will have a chance to talk about what he or she is working on and ask questions.
 ------------------------------------------------------
+- [ ] Talk about Mongo/NoSQL databases
+------------------------------------------------------
 ------------------------------------------------------
 Meeting #1:
 - [ ] Introductions - Get to meet your awesome peers and people you'll be working with on this project!
