@@ -4,6 +4,8 @@ b. Two truths and a lie.
 ------------------------------------------------------
 - [ ] Go through our task in Trello. What's done, in progress, and not started?  Each person will have a chance to talk about what he or she is working on and ask questions.
 ------------------------------------------------------
+- [ ] Testing, branching, and workflow - continue the discussion.
+------------------------------------------------------
 - [ ] Talk about Mongo/NoSQL databases
 ------------------------------------------------------
 ------------------------------------------------------
