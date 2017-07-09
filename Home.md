@@ -1,4 +1,7 @@
 # Student List News
+## Pair Coding on Course Manager
+We're renaming class manager to course manager. Leslie and Bill are pair coding and have had luck getting the Angular to work properly.  We'll should be ready to test the course manager front end on Tuesday.
+
 ## Meeting for all contributors: July 5, 2017
 **NOTE: This meeting will be on Wednesday to avoid the US Fourth of July Holiday.**
 Wednesday, June 20 at 7pm CST on Google Hangout<br><br>
